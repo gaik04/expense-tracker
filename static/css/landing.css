@@ -1,0 +1,303 @@
+/* ------------------------------------------------------------------ */
+/* Hero — overrides style.css for the landing page only               */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 4.5rem 2rem 5rem;
+    max-width: 860px;
+    margin: 0 auto;
+    gap: 3rem;
+}
+
+.hero-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Badge */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--accent-light);
+    color: var(--accent);
+    border: 1px solid #c3dfc9;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.75rem;
+}
+
+.hero-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+}
+
+/* Title */
+
+.hero-title {
+    font-size: clamp(2.75rem, 6vw, 4rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 1.25rem;
+}
+
+.hero-title-accent {
+    display: block;
+    color: var(--accent);
+    font-style: normal;
+}
+
+/* Subtitle */
+
+.hero-subtitle {
+    font-size: 1rem;
+    color: var(--ink-muted);
+    line-height: 1.75;
+    max-width: 500px;
+    margin: 0 auto 2rem;
+}
+
+/* CTA buttons */
+
+.hero-actions {
+    display: flex;
+    gap: 0.85rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-hero {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.7rem 1.5rem;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-hero:hover { background: var(--accent); }
+
+/* ------------------------------------------------------------------ */
+/* Mock browser window                                                 */
+/* ------------------------------------------------------------------ */
+
+.hero-visual {
+    width: 100%;
+    max-width: 760px;
+    display: block;
+}
+
+.mock-browser {
+    background: #f0f0f0;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 16px 56px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.mock-browser-bar {
+    background: #e8e8e8;
+    padding: 0.7rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.mock-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.mock-dot-red    { background: #ff5f57; }
+.mock-dot-yellow { background: #febc2e; }
+.mock-dot-green  { background: #28c840; }
+
+.mock-browser-body {
+    background: #ffffff;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Stat tiles */
+
+.mock-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.mock-stat {
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    border-right: 1px solid #eeeeee;
+    text-align: left;
+}
+
+.mock-stat:last-child { border-right: none; }
+
+.mock-stat-label {
+    font-size: 0.72rem;
+    color: #999;
+    font-weight: 500;
+}
+
+.mock-stat-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #111;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.mock-stat-value--plain { font-size: 1.7rem; }
+
+.mock-stat-sub {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #aaa;
+}
+
+.change-up { color: #d93025; }
+.change-ok { color: #1a7a3a; }
+
+/* Category bars */
+
+.mock-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.mock-cat-row {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mock-cat-name {
+    font-size: 0.8rem;
+    color: #555;
+    font-weight: 500;
+    text-align: right;
+}
+
+.mock-cat-track {
+    height: 8px;
+    background: #efefef;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.mock-cat-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.mock-cat-food   { background: #d4862a; }
+.mock-cat-travel { background: #3d7abf; }
+.mock-cat-bills  { background: #6b5ea8; }
+
+/* ------------------------------------------------------------------ */
+/* Modal                                                               */
+/* ------------------------------------------------------------------ */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+    z-index: 500;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.modal-overlay.is-open {
+    display: flex;
+}
+
+.modal-box {
+    position: relative;
+    width: 100%;
+    max-width: 820px;
+    background: #000;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+}
+
+.modal-close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.75rem;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s;
+}
+
+.modal-close:hover { background: rgba(0, 0, 0, 0.85); }
+
+.modal-video {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+}
+
+.modal-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                          */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 600px) {
+    .mock-stats { grid-template-columns: 1fr; }
+    .mock-stat  { border-right: none; border-bottom: 1px solid #eee; }
+    .mock-stat:last-child { border-bottom: none; }
+}
